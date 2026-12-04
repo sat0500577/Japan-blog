@@ -2,7 +2,7 @@
 <skin>
   <information>
     <name>JAPAN-LOG</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <description><![CDATA[일본 신상을 한국인이 살 수 있게 정리하는 잡지형 스킨. 와시 종이 바탕, 쪽빛 구조선, 한국인 구매 카드(장부형) 서식 포함.]]></description>
     <license><![CDATA[JAPAN-LOG 블로그 전용으로 제작한 스킨입니다. 무단 재배포하지 마세요.]]></license>
   </information>
@@ -39,7 +39,7 @@
       <showValue>1</showValue>
     </tree>
     <contentWidth>720</contentWidth>
-    <cover><![CDATA[[{"name":"cover-story","title":"","dataType":"RECENT","data":{"category":"ALL","size":1}},{"name":"pick3","title":"이번 주 살 만한 것","dataType":"CUSTOM","data":[{"title":"상품명 · 298엔","summary":"","url":"","thumbnail":""},{"title":"상품명 · 1,080엔","summary":"","url":"","thumbnail":""},{"title":"상품명 · 178엔","summary":"","url":"","thumbnail":""}]},{"name":"latest","title":"최신 글","dataType":"RECENT","data":{"category":"ALL","size":8}}]]]></cover>
+    <cover><![CDATA[[{"name":"cover-story","title":"","dataType":"RECENT","data":{"category":"ALL","size":1}},{"name":"latest","title":"최신 글","dataType":"RECENT","data":{"category":"ALL","size":8}}]]]></cover>
   </default>
   <cover>
     <item>

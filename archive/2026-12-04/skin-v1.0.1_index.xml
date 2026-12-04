@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <information>
+    <name>JAPAN-LOG</name>
+    <version>1.0.1</version>
+    <description><![CDATA[일본 신상을 한국인이 살 수 있게 정리하는 잡지형 스킨. 와시 종이 바탕, 쪽빛 구조선, 한국인 구매 카드(장부형) 서식 포함.]]></description>
+    <license><![CDATA[JAPAN-LOG 블로그 전용으로 제작한 스킨입니다. 무단 재배포하지 마세요.]]></license>
+  </information>
+  <author>
+    <name>JAPAN-LOG</name>
+    <homepage></homepage>
+    <email></email>
+  </author>
+  <default>
+    <recentEntries>6</recentEntries>
+    <recentComments>5</recentComments>
+    <recentTrackbacks>5</recentTrackbacks>
+    <itemsOnGuestbook>10</itemsOnGuestbook>
+    <tagsInCloud>40</tagsInCloud>
+    <sortInCloud>1</sortInCloud>
+    <expandComment>1</expandComment>
+    <expandTrackback>0</expandTrackback>
+    <lengthOfRecentNotice>30</lengthOfRecentNotice>
+    <lengthOfRecentEntry>40</lengthOfRecentEntry>
+    <lengthOfRecentComment>30</lengthOfRecentComment>
+    <lengthOfRecentTrackback>30</lengthOfRecentTrackback>
+    <lengthOfLink>30</lengthOfLink>
+    <entriesOnPage>13</entriesOnPage>
+    <entriesOnList>12</entriesOnList>
+    <showListOnCategory>0</showListOnCategory>
+    <showListOnArchive>0</showListOnArchive>
+    <showListLock>1</showListLock>
+    <tree>
+      <color>1c1a17</color>
+      <bgColor>f5efe3</bgColor>
+      <activeColor>1f3a68</activeColor>
+      <activeBgColor>f5efe3</activeBgColor>
+      <labelLength>20</labelLength>
+      <showValue>1</showValue>
+    </tree>
+    <contentWidth>720</contentWidth>
+    <cover><![CDATA[[{"name":"cover-story","title":"","dataType":"RECENT","data":{"category":"ALL","size":1}},{"name":"latest","title":"최신 글","dataType":"RECENT","data":{"category":"ALL","size":8}}]]]></cover>
+  </default>
+  <cover>
+    <item>
+      <name>cover-story</name>
+      <label><![CDATA[커버 스토리 (큰 사진 1개)]]></label>
+      <description><![CDATA[홈 맨 위 큰 기사. '최신 글' 1개로 두면 새 글이 자동으로 커버가 됩니다.]]></description>
+    </item>
+    <item>
+      <name>pick3</name>
+      <label><![CDATA[이번 주 살 만한 것 (순위)]]></label>
+      <description><![CDATA[번호 순위 목록. '직접 입력'으로 제목에 "상품명 · 298엔"처럼 가격까지 적으면 가격이 오른쪽에 따로 표시됩니다.]]></description>
+    </item>
+    <item>
+      <name>section</name>
+      <label><![CDATA[카테고리 섹션 (글 4개)]]></label>
+      <description><![CDATA[커버 제목을 카테고리 이름(예: 편의점)과 똑같이 적으면 그 카테고리 색과 일본어 라벨이 붙습니다. 더보기 주소에 카테고리 주소를 넣으세요.]]></description>
+    </item>
+    <item>
+      <name>latest</name>
+      <label><![CDATA[최신 글 (제목 목록)]]></label>
+      <description><![CDATA[카테고리 라벨과 날짜가 붙은 제목 목록입니다.]]></description>
+    </item>
+  </cover>
+  <variables>
+    <variablegroup name="기본">
+      <variable>
+        <name>masthead_mode</name>
+        <label><![CDATA[제호 옆 날짜]]></label>
+        <description><![CDATA[최근 업데이트: 가장 최근 글 날짜(예: 최근 업데이트 12.04). 주간 표지: 오늘 기준 주차(예: 2026년 12월 첫째 주).]]></description>
+        <type>SELECT</type>
+        <option><![CDATA[[{"name":"recent","label":"최근 업데이트","value":"recent"},{"name":"weekly","label":"주간 표지","value":"weekly"}]]]></option>
+        <default>recent</default>
+      </variable>
+      <variable>
+        <name>krw_per_100yen</name>
+        <label><![CDATA[환율 (100엔당 원)]]></label>
+        <description><![CDATA[구매 카드의 "약 ○○원" 계산에 씁니다. 숫자만 적으세요 (예: 930). 비우면 원화를 표시하지 않습니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default>930</default>
+      </variable>
+    </variablegroup>
+    <variablegroup name="카테고리">
+      <variable>
+        <name>cat1_name</name>
+        <label><![CDATA[1번 카테고리 이름]]></label>
+        <description><![CDATA[모음·랭킹 (주홍 今週). 블로그의 상위 카테고리 이름과 똑같이 적으세요. 하위 카테고리도 이 색을 따릅니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default><![CDATA[모음·랭킹]]></default>
+      </variable>
+      <variable>
+        <name>cat1_hub</name>
+        <label><![CDATA[1번 허브 글 주소]]></label>
+        <description><![CDATA[글 끝 "모아 보기" 칸이 이 주소로 갑니다. 비워 두면 카테고리 목록으로 갑니다. https://로 시작하는 주소만 쓰입니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default></default>
+      </variable>
+      <variable>
+        <name>cat2_name</name>
+        <label><![CDATA[2번 카테고리 이름]]></label>
+        <description><![CDATA[편의점 (초록 コンビニ). 블로그의 상위 카테고리 이름과 똑같이 적으세요. 하위 카테고리도 이 색을 따릅니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default><![CDATA[편의점]]></default>
+      </variable>
+      <variable>
+        <name>cat2_hub</name>
+        <label><![CDATA[2번 허브 글 주소]]></label>
+        <description><![CDATA[글 끝 "모아 보기" 칸이 이 주소로 갑니다. 비워 두면 카테고리 목록으로 갑니다. https://로 시작하는 주소만 쓰입니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default></default>
+      </variable>
+      <variable>
+        <name>cat3_name</name>
+        <label><![CDATA[3번 카테고리 이름]]></label>
+        <description><![CDATA[과자·간식 (황토 お菓子). 블로그의 상위 카테고리 이름과 똑같이 적으세요. 하위 카테고리도 이 색을 따릅니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default><![CDATA[과자·간식]]></default>
+      </variable>
+      <variable>
+        <name>cat3_hub</name>
+        <label><![CDATA[3번 허브 글 주소]]></label>
+        <description><![CDATA[글 끝 "모아 보기" 칸이 이 주소로 갑니다. 비워 두면 카테고리 목록으로 갑니다. https://로 시작하는 주소만 쓰입니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default></default>
+      </variable>
+      <variable>
+        <name>cat4_name</name>
+        <label><![CDATA[4번 카테고리 이름]]></label>
+        <description><![CDATA[가챠·캐릭터 (분홍 ガチャ). 블로그의 상위 카테고리 이름과 똑같이 적으세요. 하위 카테고리도 이 색을 따릅니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default><![CDATA[가챠·캐릭터]]></default>
+      </variable>
+      <variable>
+        <name>cat4_hub</name>
+        <label><![CDATA[4번 허브 글 주소]]></label>
+        <description><![CDATA[글 끝 "모아 보기" 칸이 이 주소로 갑니다. 비워 두면 카테고리 목록으로 갑니다. https://로 시작하는 주소만 쓰입니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default></default>
+      </variable>
+      <variable>
+        <name>cat5_name</name>
+        <label><![CDATA[5번 카테고리 이름]]></label>
+        <description><![CDATA[드럭스토어 (청록 ドラッグ). 블로그의 상위 카테고리 이름과 똑같이 적으세요. 하위 카테고리도 이 색을 따릅니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default><![CDATA[드럭스토어]]></default>
+      </variable>
+      <variable>
+        <name>cat5_hub</name>
+        <label><![CDATA[5번 허브 글 주소]]></label>
+        <description><![CDATA[글 끝 "모아 보기" 칸이 이 주소로 갑니다. 비워 두면 카테고리 목록으로 갑니다. https://로 시작하는 주소만 쓰입니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default></default>
+      </variable>
+      <variable>
+        <name>cat6_name</name>
+        <label><![CDATA[6번 카테고리 이름]]></label>
+        <description><![CDATA[잡화점 (갈색 雑貨). 블로그의 상위 카테고리 이름과 똑같이 적으세요. 하위 카테고리도 이 색을 따릅니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default><![CDATA[잡화점]]></default>
+      </variable>
+      <variable>
+        <name>cat6_hub</name>
+        <label><![CDATA[6번 허브 글 주소]]></label>
+        <description><![CDATA[글 끝 "모아 보기" 칸이 이 주소로 갑니다. 비워 두면 카테고리 목록으로 갑니다. https://로 시작하는 주소만 쓰입니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default></default>
+      </variable>
+      <variable>
+        <name>cat7_name</name>
+        <label><![CDATA[7번 카테고리 이름]]></label>
+        <description><![CDATA[여행 (보라 旅). 블로그의 상위 카테고리 이름과 똑같이 적으세요. 하위 카테고리도 이 색을 따릅니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default><![CDATA[여행]]></default>
+      </variable>
+      <variable>
+        <name>cat7_hub</name>
+        <label><![CDATA[7번 허브 글 주소]]></label>
+        <description><![CDATA[글 끝 "모아 보기" 칸이 이 주소로 갑니다. 비워 두면 카테고리 목록으로 갑니다. https://로 시작하는 주소만 쓰입니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default></default>
+      </variable>
+      <variable>
+        <name>cat8_name</name>
+        <label><![CDATA[8번 카테고리 이름]]></label>
+        <description><![CDATA[구매 가이드 (쪽빛 買い方). 블로그의 상위 카테고리 이름과 똑같이 적으세요. 하위 카테고리도 이 색을 따릅니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default><![CDATA[구매 가이드]]></default>
+      </variable>
+      <variable>
+        <name>cat8_hub</name>
+        <label><![CDATA[8번 허브 글 주소]]></label>
+        <description><![CDATA[글 끝 "모아 보기" 칸이 이 주소로 갑니다. 비워 두면 카테고리 목록으로 갑니다. https://로 시작하는 주소만 쓰입니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default></default>
+      </variable>
+      <variable>
+        <name>cat9_name</name>
+        <label><![CDATA[9번 카테고리 이름]]></label>
+        <description><![CDATA[브랜드·콜라보 (올리브 ブランド). 블로그의 상위 카테고리 이름과 똑같이 적으세요. 하위 카테고리도 이 색을 따릅니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default><![CDATA[브랜드·콜라보]]></default>
+      </variable>
+      <variable>
+        <name>cat9_hub</name>
+        <label><![CDATA[9번 허브 글 주소]]></label>
+        <description><![CDATA[글 끝 "모아 보기" 칸이 이 주소로 갑니다. 비워 두면 카테고리 목록으로 갑니다. https://로 시작하는 주소만 쓰입니다.]]></description>
+        <type>STRING</type>
+        <option />
+        <default></default>
+      </variable>
+    </variablegroup>
+  </variables>
+</skin>

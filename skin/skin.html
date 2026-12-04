@@ -31,7 +31,7 @@
 
 <header class="jl-mast">
   <div class="jl-wrap jl-mast-in">
-    <a class="jl-logo" href="[##_blog_link_##]" aria-label="[##_title_##] 홈">JAPAN<span class="jl-hy">-</span>LOG</a>
+    <a class="jl-logo" href="[##_blog_link_##]" translate="no" aria-label="[##_title_##] 홈">JAPAN<span class="jl-hy">-</span>LOG</a>
     <p class="jl-issue"><span class="jl-issue-date" data-jl-issue></span><span class="jl-desc">[##_desc_##]</span></p>
   </div>
 </header>
@@ -61,19 +61,20 @@
 
     <!-- 홈 커버 -->
     <s_cover_group>
+      <h1 class="jl-sr">[##_title_##] 홈</h1>
       <div class="jl-covers">
         <s_cover_rep>
 
           <s_cover name="cover-story">
             <section class="jl-cover-story" aria-label="커버 스토리">
               <s_cover_item>
-                <article class="jl-story" data-cat="[##_cover_item_category_##]">
+                <article class="jl-story">
                   <s_cover_item_thumbnail>
-                    <a class="jl-story-img" href="[##_cover_item_url_##]" tabindex="-1" aria-hidden="true"><img src="https://i1.daumcdn.net/thumb/C800x600/?fname=[##_cover_item_thumbnail_##]" alt=""></a>
+                    <a class="jl-story-img" href="[##_cover_item_url_##]" tabindex="-1" aria-hidden="true"><img src="https://i1.daumcdn.net/thumb/C800x600/?fname=[##_cover_item_thumbnail_##]" alt="" width="800" height="600" fetchpriority="high"></a>
                   </s_cover_item_thumbnail>
                   <div class="jl-story-text">
                     <s_cover_item_article_info>
-                      <a class="jl-lab" href="[##_cover_item_category_url_##]">[##_cover_item_category_##]</a>
+                      <a class="jl-lab" href="[##_cover_item_category_url_##]" data-cat="[##_cover_item_category_##]">[##_cover_item_category_##]</a>
                     </s_cover_item_article_info>
                     <h2 class="jl-story-title"><a href="[##_cover_item_url_##]">[##_cover_item_title_##]</a></h2>
                     <p class="jl-story-sum">[##_cover_item_summary_##]</p>
@@ -107,7 +108,7 @@
                 <s_cover_item>
                   <li class="jl-tile">
                     <a href="[##_cover_item_url_##]">
-                      <s_cover_item_thumbnail><span class="jl-thumb"><img src="https://i1.daumcdn.net/thumb/C320x320/?fname=[##_cover_item_thumbnail_##]" alt="" loading="lazy"></span></s_cover_item_thumbnail>
+                      <s_cover_item_thumbnail><span class="jl-thumb"><img src="https://i1.daumcdn.net/thumb/C320x320/?fname=[##_cover_item_thumbnail_##]" alt="" width="320" height="320" loading="lazy"></span></s_cover_item_thumbnail>
                       <strong class="jl-tile-title">[##_cover_item_title_##]</strong>
                       <s_cover_item_article_info><span class="jl-date">[##_cover_item_simple_date_##]</span></s_cover_item_article_info>
                     </a>
@@ -175,7 +176,7 @@
         <div class="jl-lock">
           <label for="[##_article_password_##]">비밀번호를 입력하면 글을 볼 수 있어요.</label>
           <div class="jl-lock-row">
-            <input type="password" id="[##_article_password_##]" name="[##_article_password_##]" onkeydown="if (event.keyCode == 13) { [##_article_dissolve_##] }">
+            <input type="password" autocomplete="off" id="[##_article_password_##]" name="[##_article_password_##]" onkeydown="if (event.keyCode == 13) { [##_article_dissolve_##] }">
             <button type="button" onclick="[##_article_dissolve_##]">글 열기</button>
           </div>
         </div>
@@ -188,7 +189,7 @@
         <article class="jl-card" data-cat="[##_article_rep_category_##]">
           <a class="jl-card-link" href="[##_article_rep_link_##]">
             <s_article_rep_thumbnail>
-              <span class="jl-thumb"><img src="[##_article_rep_thumbnail_url_##]" alt="" loading="lazy"></span>
+              <span class="jl-thumb"><img src="[##_article_rep_thumbnail_url_##]" alt="" width="320" height="320" loading="lazy"></span>
             </s_article_rep_thumbnail>
             <span class="jl-card-text">
               <span class="jl-lab">[##_article_rep_category_##]</span>
@@ -209,8 +210,8 @@
             <s_ad_div>
               <p class="jl-admin">
                 <a href="[##_s_ad_m_link_##]">수정</a>
-                <a href="#" onclick="[##_s_ad_s2_onclick_##]">[##_s_ad_s2_label_##]으로 바꾸기</a>
-                <a href="#" onclick="[##_s_ad_d_onclick_##]">삭제</a>
+                <button type="button" onclick="[##_s_ad_s2_onclick_##]">[##_s_ad_s2_label_##]으로 바꾸기</button>
+                <button type="button" onclick="[##_s_ad_d_onclick_##]">삭제</button>
               </p>
             </s_ad_div>
           </header>
@@ -236,7 +237,7 @@
                   <s_article_related_rep>
                     <li class="jl-tile [##_article_related_rep_type_##]">
                       <a href="[##_article_related_rep_link_##]">
-                        <s_article_related_rep_thumbnail><span class="jl-thumb"><img src="[##_article_related_rep_thumbnail_link_##]" alt="" loading="lazy"></span></s_article_related_rep_thumbnail>
+                        <s_article_related_rep_thumbnail><span class="jl-thumb"><img src="[##_article_related_rep_thumbnail_link_##]" alt="" width="320" height="320" loading="lazy"></span></s_article_related_rep_thumbnail>
                         <strong class="jl-tile-title">[##_article_related_rep_title_##]</strong>
                         <span class="jl-date">[##_article_related_rep_date_##]</span>
                       </a>
@@ -334,7 +335,7 @@
 <footer class="jl-footer">
   <div class="jl-wrap jl-footer-in">
     <div class="jl-footer-about">
-      <a class="jl-logo jl-logo-sm" href="[##_blog_link_##]">JAPAN<span class="jl-hy">-</span>LOG</a>
+      <a class="jl-logo jl-logo-sm" href="[##_blog_link_##]" translate="no">JAPAN<span class="jl-hy">-</span>LOG</a>
       <p>[##_desc_##]</p>
     </div>
     <s_sidebar>
@@ -351,7 +352,7 @@
           <h2 class="jl-side-title"><label for="jl-q">검색</label></h2>
           <s_search>
             <div class="jl-search-row">
-              <input id="jl-q" type="search" name="[##_search_name_##]" value="[##_search_text_##]" placeholder="상품명, 가게 이름" onkeypress="if (event.keyCode == 13) { [##_search_onclick_submit_##] }">
+              <input id="jl-q" type="search" name="[##_search_name_##]" value="[##_search_text_##]" autocomplete="off" placeholder="상품명, 가게 이름…" onkeypress="if (event.keyCode == 13) { [##_search_onclick_submit_##] }">
               <button type="button" onclick="[##_search_onclick_submit_##]">검색</button>
             </div>
           </s_search>

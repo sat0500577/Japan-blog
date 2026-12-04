@@ -19,19 +19,21 @@
     return n;
   }
   function norm(s) { return String(s || '').replace(/\s+/g, '').toLowerCase(); }
+  /* 티스토리가 치환하지 못한 값("[##_..._##]")은 빈 값으로 본다 */
+  function clean(s) { s = String(s || ''); return /\[##_[a-z0-9_]+_##\]/.test(s) ? '' : s; }
 
   var cfgEl = $('#jl-config');
   var cfg = cfgEl ? cfgEl.dataset : {};
   var names = [];
   var hubs = [];
   for (var i = 1; i <= SLOTS; i++) {
-    names[i] = norm(cfg['c' + i]);
-    hubs[i] = cfg['h' + i] || '';
+    names[i] = norm(clean(cfg['c' + i]));
+    hubs[i] = clean(cfg['h' + i]);
   }
 
   /* "편의점/로손" -> { top: "편의점", sub: "로손", slot: 2 } */
   function parseCat(raw) {
-    var text = String(raw || '').trim();
+    var text = clean(raw).trim();
     var parts = text.split('/');
     var top = (parts[0] || '').trim();
     var sub = parts.slice(1).join('/').trim();
@@ -119,8 +121,12 @@
 
   /* 4. 엔 -> "약 ○○원" */
   var rate = parseFloat(String(cfg.rate || '').replace(/[^\d.]/g, ''));
+  /* 엔 가격 찾기: "1,200엔"·"1,200円"·"¥1,200"·"1,200 JPY"만 가격으로 본다 ("3개", "8%"는 무시).
+     표시 없이 숫자만 적힌 경우("1,200")도 가격으로 본다. */
   function yenOf(text) {
-    var m = /([\d,]+(?:\.\d+)?)\s*(엔|円|¥|JPY)?/.exec(String(text).replace(/¥\s*/, ''));
+    var t = String(text);
+    var m = /([\d,]+(?:\.\d+)?)\s*(?:엔|円|JPY)/.exec(t) || /[¥￥]\s*([\d,]+(?:\.\d+)?)/.exec(t);
+    if (!m) m = /^\s*([\d,]+(?:\.\d+)?)\s*$/.exec(t);
     return m ? parseFloat(m[1].replace(/,/g, '')) : NaN;
   }
   function won(yen) { return Math.round(yen * rate / 100 / 10) * 10; }
@@ -138,7 +144,7 @@
   /* 5. 홈 "살 만한 것" 제목의 가격 분리: "상품명 · 298엔" */
   $$('[data-jl-price-title]').forEach(function (a) {
     var t = a.textContent.trim();
-    var m = /^(.*\S)\s*[·|\-–]\s*([\d,]+\s*엔)$/.exec(t);
+    var m = /^(.*\S)\s*[·|\-–]\s*([\d,]+\s*(?:엔|円)|[¥￥]\s*[\d,]+)$/.exec(t);
     a.textContent = '';
     a.appendChild(el('span', 'jl-rank-name', m ? m[1] : t));
     if (m) a.appendChild(el('span', 'jl-rank-price', m[2].replace(/\s+/g, '')));
