@@ -10,6 +10,8 @@
  */
 
 :root {
+  /* 다크 모드 없음: 폰 브라우저가 자동으로 어둡게 바꾸지 않게 밝은 화면만 쓴다고 알린다 */
+  color-scheme: only light;
   --bg: #f5efe3;
   --ink: #1c1a17;
   --muted: #5d564b;
