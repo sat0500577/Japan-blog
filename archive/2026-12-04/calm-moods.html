@@ -1,0 +1,200 @@
+<title>JAPAN-LOG 차분한 분위기 3안</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+JP:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a design review the owner reads on a phone and decides from
+   IDEA the real post page, printed three ways, side by side like proofs on a desk
+   PICTURE three phone-width post mockups using the same sample article
+   COLOUR outer page neutral (adapts to theme); inside the proofs the fixed washi tokens
+   TYPE Noto Serif KR for titles, Noto Sans KR standing in for Pretendard
+   LAYOUT laptop: three proofs in a row with notes under each; 720px: proof left, notes right; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16161a);--ink:light-dark(#1c1a17,#ece8e1);--mut:light-dark(#5d564b,#a9a294);--line:light-dark(#e4ddd0,#34322e);--rec:light-dark(#1f3a68,#9fb6e0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1.page{font:700 clamp(28px,4vw,40px)/1.2 "Noto Serif KR",serif;letter-spacing:-.02em;margin:0 0 12px}
+.lead{max-width:44em;color:var(--mut);margin:0}
+.lead strong{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px}
+.col{display:flex;flex-direction:column;gap:18px}
+.notes h2{font:700 22px/1.3 "Noto Serif KR",serif;margin:0 0 4px}
+.notes .one{color:var(--mut);margin:0 0 10px}
+.notes dl{margin:0;display:grid;grid-template-columns:5.2em 1fr;gap:6px 12px;font-size:15px}
+.notes dt{color:var(--mut)}
+.notes dd{margin:0}
+.rec{display:inline-block;font-size:13px;font-weight:700;color:var(--rec);border:1px solid var(--rec);border-radius:3px;padding:1px 8px;margin-bottom:8px}
+.scroll{overflow-x:auto}
+table.cmp{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.cmp thead th{font-weight:700;border-bottom:2px solid var(--ink)}
+.cmp tbody th{font-weight:500;color:var(--mut);white-space:nowrap}
+h2.sec{font:700 24px/1.3 "Noto Serif KR",serif;margin:0 0 14px}
+.small{font-size:13px;color:var(--mut);margin-top:14px}
+@media(max-width:1180px){.grid{grid-template-columns:1fr}.col{display:grid;grid-template-columns:390px 1fr;gap:28px;align-items:start}}
+@media(max-width:700px){.col{grid-template-columns:1fr}}
+
+/* ---------- proofs: fixed washi world ---------- */
+.proof{--p:#f5efe3;--pi:#1c1a17;--pm:#5d564b;--pl:#d8ccb6;--pc:#fffaf0;--ver:#e0482a;--ind:#1f3a68;--cvs:#2f7a52;
+  width:100%;max-width:390px;background:var(--p);color:var(--pi);border:1px solid #cfc3ad;border-radius:6px;overflow:hidden;color-scheme:light;font-family:"Noto Sans KR",sans-serif}
+.mast{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:16px 18px 10px}
+.logo{font:22px/1 "Archivo Black",sans-serif;letter-spacing:-.01em}
+.logo b{color:var(--ver);font-weight:400}
+.upd{font-size:13px;color:var(--pm);white-space:nowrap}
+.nav{display:flex;gap:16px;padding:10px 18px;font-size:14px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.nav span{flex:none}
+.nav span::before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;background:var(--c,#1c1a17);vertical-align:1px}
+.art{padding:22px 18px 26px}
+.lab{display:flex;gap:8px;align-items:center;font-size:14px;margin:0 0 10px}
+.lab .cat{font-weight:700;color:var(--cvs)}
+.lab .ja{font:500 13px "Noto Sans JP",sans-serif;color:var(--pm)}
+.lab .sub{color:var(--pm)}
+.art h3{font-family:"Noto Serif KR",serif;margin:0;letter-spacing:-.02em}
+.date{font-size:13px;color:var(--pm);margin:10px 0 0}
+.dek{margin:16px 0 0}
+.buy{margin:20px 0 4px}
+.buy .bh{font-weight:700;font-size:14px;margin:0 0 6px}
+.row{display:grid;grid-template-columns:5.6em 1fr;gap:10px;padding:8px 0;font-size:15px}
+.row .k{color:var(--pm)}
+.yen{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.won{color:var(--pm);white-space:nowrap;margin-left:6px;font-size:14px}
+.src a{color:inherit}
+.art h4{font-family:"Noto Serif KR",serif;margin:26px 0 8px}
+.art p.b{margin:0}
+.stamp{display:none}
+
+/* 1 문고본 */
+.d1 .mast{border-bottom:1px solid var(--pi)}
+.d1 .nav{border-bottom:1px solid var(--pl)}
+.d1 h3{font-weight:700;font-size:25px;line-height:1.42}
+.d1 .art{font-size:17px;line-height:1.92;padding-inline:22px}
+.d1 .dek{color:var(--pm)}
+.d1 .buy{border-top:1px solid var(--pi);border-bottom:1px solid var(--pi);padding:12px 0 6px}
+.d1 .row+.row{border-top:1px solid var(--pl)}
+.d1 h4{font-size:19px;font-weight:700}
+
+/* 2 장부 */
+.d2 .mast{border-bottom:3px solid var(--ind)}
+.d2 .nav{border-bottom:1px solid var(--ind)}
+.d2 .lab .cat{color:var(--cvs)}
+.d2 h3{font-weight:900;font-size:24px;line-height:1.4}
+.d2 .art{font-size:16.5px;line-height:1.82}
+.d2 .dek{font-weight:500}
+.d2 .buy{background:var(--pc);border:1px solid var(--pl);border-top:3px solid var(--ind);padding:12px 14px 8px}
+.d2 .buy .bh{color:var(--ind)}
+.d2 .row{grid-template-columns:auto 1fr;align-items:baseline}
+.d2 .row .k{display:flex;align-items:baseline;gap:6px}
+.d2 .row .k::after{content:"";flex:1;border-bottom:1px dotted #b9ab92;min-width:16px;transform:translateY(-4px)}
+.d2 .row{grid-template-columns:1fr}
+.d2 .row{display:flex;gap:6px;justify-content:space-between}
+.d2 .row .k{flex:1}
+.d2 .row .v{text-align:right}
+.d2 .row.first .yen{font-size:22px;color:var(--ver)}
+.d2 h4{font-size:18px;font-weight:900;color:var(--ind)}
+
+/* 3 오후의 잡지 */
+.d3{--p:#efe7d7}
+.d3 .mast,.d3 .nav{background:var(--p)}
+.d3 .nav{padding-bottom:14px}
+.d3 .art{background:var(--pc);margin:0 10px 12px;border-radius:4px;padding:24px 18px 28px;font-size:17px;line-height:1.95;box-shadow:0 1px 0 #d8ccb6}
+.d3 .lab .cat{background:color-mix(in srgb,var(--cvs) 13%,var(--pc));padding:2px 9px;border-radius:3px}
+.d3 h3{font-weight:700;font-size:25px;line-height:1.45}
+.d3 .buy{position:relative;background:#f5efe3;border-radius:4px;padding:14px 14px 8px}
+.d3 .stamp{display:grid;place-items:center;position:absolute;right:12px;top:10px;width:50px;height:50px;border:2px solid var(--ver);border-radius:50%;color:var(--ver);font:500 12px/1.15 "Noto Sans JP",sans-serif;text-align:center;transform:rotate(-8deg)}
+.d3 .row{padding:6px 0}
+.d3 h4{font-size:19px;font-weight:700}
+</style>
+
+<div class="band"><div class="wrap">
+  <h1 class="page">차분하고 읽기 편한 분위기, 세 가지 방향</h1>
+  <p class="lead">02. 디자인 초안에서 정한 것(와시 종이 색, 잡지·뉴스 형식, 글꼴, 구매 카드 위치)은 그대로 두고, <strong>선 굵기, 포인트색 쓰는 곳, 글자 크기와 줄간격, 구매 카드 모양</strong>만 바꿔 분위기를 다르게 했습니다. 검색으로 바로 들어오는 글 페이지를 기준으로, 같은 예시 글을 폰 폭으로 세 번 조판했습니다. 추천은 <strong>2안 장부</strong>입니다.</p>
+
+  <div class="grid" id="grid">
+    <div class="col">
+      <div class="proof d1" data-proof></div>
+      <div class="notes">
+        <h2>1안 문고본</h2>
+        <p class="one">책을 읽듯 조용한 지면. 장식을 거의 다 걷어냅니다.</p>
+        <dl>
+          <dt>바뀌는 것</dt><dd>굵은 먹선 대신 가는 선 한 줄. 제목 굵기 900 → 700. 본문 17px, 줄간격 1.9. 주홍은 제호 하이픈에만.</dd>
+          <dt>좋은 점</dt><dd>긴 글, 여행 글, 구매 가이드를 읽을 때 가장 편합니다.</dd>
+          <dt>아쉬운 점</dt><dd>구매 카드가 본문과 비슷하게 조용해서 가격이 덜 눈에 띕니다. "3초 안에 가격 찾기"엔 약합니다.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="col">
+      <div class="proof d2" data-proof></div>
+      <div class="notes">
+        <span class="rec">추천</span>
+        <h2>2안 장부</h2>
+        <p class="one">백화점 상품 대장처럼 정돈된 지면. 질서로 차분함을 만듭니다.</p>
+        <dl>
+          <dt>바뀌는 것</dt><dd>구조선과 소제목을 먹색 대신 쪽빛으로. 주홍은 가격 숫자에만. 구매 카드는 점선으로 이어진 장부 줄.</dd>
+          <dt>좋은 점</dt><dd>본문은 조용한데 가격과 판매 기간은 바로 보입니다. 닛케이 트렌디식 가격표와 가장 가깝습니다.</dd>
+          <dt>아쉬운 점</dt><dd>쪽빛이 많아 조금 단정하고 차가운 인상. 손맛은 도장·일본어 라벨로 보태야 합니다.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="col">
+      <div class="proof d3" data-proof></div>
+      <div class="notes">
+        <h2>3안 오후의 잡지</h2>
+        <p class="one">와시 종이 위에 한 장 더 올린 따뜻한 주말판 지면.</p>
+        <dl>
+          <dt>바뀌는 것</dt><dd>본문이 밝은 종이(#fffaf0) 한 장 위에 놓임. 카테고리 라벨은 옅은 색 바탕. 구매 카드에 주홍 도장.</dd>
+          <dt>좋은 점</dt><dd>가장 부드럽고 손맛이 있습니다. 가챠·과자처럼 가벼운 글과 잘 맞습니다.</dd>
+          <dt>아쉬운 점</dt><dd>종이를 겹친 만큼 화면 폭을 씁니다. 도장이 매번 나오면 금방 장식처럼 보일 수 있습니다.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <p class="small">예시 글과 가격, 환율(1엔 = 약 9.3원)은 시안용입니다. 본문 글꼴은 Pretendard 대신 비슷한 Noto Sans KR로 보여 줍니다.</p>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <h2 class="sec">한눈에 비교</h2>
+  <div class="scroll"><table class="cmp">
+    <thead><tr><th></th><th>1안 문고본</th><th>2안 장부</th><th>3안 오후의 잡지</th></tr></thead>
+    <tbody>
+      <tr><th>제호 아래 선</th><td>먹색 1px</td><td>쪽빛 3px</td><td>선 없음, 종이 겹침으로 구분</td></tr>
+      <tr><th>제목</th><td>명조 700, 25px</td><td>명조 900, 24px</td><td>명조 700, 25px</td></tr>
+      <tr><th>본문</th><td>17px / 1.9</td><td>16.5px / 1.8</td><td>17px / 1.95</td></tr>
+      <tr><th>주홍 쓰는 곳</th><td>제호 하이픈</td><td>제호 하이픈, 가격 숫자</td><td>제호 하이픈, 도장</td></tr>
+      <tr><th>구매 카드</th><td>위아래 선만 있는 표</td><td>카드 바탕 + 점선 장부</td><td>안쪽 종이 + 도장</td></tr>
+      <tr><th>홈에서는</th><td>여백 넓은 목록, 썸네일 작게</td><td>순위·가격이 줄 맞춰 정렬</td><td>섹션마다 종이 한 장씩</td></tr>
+      <tr><th>잘 맞는 글</th><td>여행, 구매 가이드</td><td>편의점, 드럭스토어, 모음·랭킹</td><td>과자, 가챠, 팝업 카페</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">세 안 모두 초안의 규칙은 그대로 지킵니다: 13px 미만 글자 없음, 메뉴 상단 고정 없음, 카테고리 색은 작은 면적에만, 다크 모드 없음.</p>
+</div></div>
+
+<template id="tpl">
+  <div class="mast"><span class="logo">JAPAN<b>-</b>LOG</span><span class="upd">최근 업데이트 12.04</span></div>
+  <div class="nav"><span>전체</span><span style="--c:#2f7a52">편의점</span><span style="--c:#b87400">과자·간식</span><span style="--c:#c73b74">가챠·캐릭터</span><span style="--c:#1f6b72">드럭스토어</span><span style="--c:#6b4aa8">여행</span></div>
+  <div class="art">
+    <p class="lab"><span class="cat">편의점</span><span class="ja" lang="ja">コンビニ</span><span class="sub">세븐일레븐</span></p>
+    <h3>세븐일레븐 말차 크림 메론빵, 12월 한정으로 나왔다</h3>
+    <p class="date">2026.12.04</p>
+    <p class="dek">겉은 바삭한 메론빵, 안은 우지 말차 크림. 간토·도호쿠 매장에서 12월 29일까지 판다.</p>
+    <div class="buy">
+      <span class="stamp" lang="ja">12月<br>限定</span>
+      <p class="bh">구매 정보</p>
+      <div class="row first"><span class="k">가격</span><span class="v"><span class="yen">298엔</span><span class="won">약 2,770원</span></span></div>
+      <div class="row"><span class="k">판매 기간</span><span class="v">12.02 ~ 12.29</span></div>
+      <div class="row"><span class="k">판매처</span><span class="v">세븐일레븐 간토·도호쿠</span></div>
+      <div class="row"><span class="k">한국 구매</span><span class="v">불가, 현지에서만</span></div>
+      <div class="row"><span class="k">기준</span><span class="v src">12.04 공식 신상품 페이지</span></div>
+    </div>
+    <h4>어디서 살 수 있나</h4>
+    <p class="b">간토와 도호쿠 지역 세븐일레븐에서만 판다. 도쿄 시내 매장은 대부분 들어왔고, 오후가 되면 빵 코너가 비는 곳이 많다.</p>
+  </div>
+</template>
+
+<script>
+{
+  const tpl = document.getElementById('tpl');
+  document.querySelectorAll('[data-proof]').forEach(el => el.appendChild(tpl.content.cloneNode(true)));
+}
+</script>

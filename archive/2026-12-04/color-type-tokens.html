@@ -1,0 +1,114 @@
+<title>JAPAN-LOG 색과 글꼴</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Serif+KR:wght@700;900&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a calm product ledger, warm paper
+   IDEA the skin's own spec sheet printed like a department-store ledger page
+   PICTURE a live sample article (title, ledger buy card) set in the final tokens
+   COLOUR washi #f5efe3, ink #1c1a17, indigo #1f3a68 structure, vermilion only on yen
+   TYPE Archivo Black wordmark, Noto Serif KR 900 titles, Pretendard body (Noto Sans KR stands in here)
+   LAYOUT laptop: sample left, decisions right; phone: decisions under sample */
+:root{color-scheme:light;--bg:#f5efe3;--ink:#1c1a17;--muted:#5d564b;--line:#d8ccb6;--card:#fffaf0;--ver:#e0482a;--ver-t:#b83a1f;--ind:#1f3a68}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.8 'Pretendard','Noto Sans KR','Noto Sans JP',sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.mast{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;border-bottom:3px solid var(--ind);padding-bottom:10px}
+.logo{font:400 clamp(30px,5vw,44px)/1 'Archivo Black',sans-serif;letter-spacing:-.01em}
+.logo b{color:var(--ver);font-weight:400}
+.mast p{margin:0;color:var(--muted);font-size:14px}
+.grid{display:grid;gap:40px;margin-top:28px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
+h2{font:900 21px/1.4 'Noto Serif KR',serif;color:var(--ind);margin:0 0 12px}
+.lab{font-size:13px;font-weight:700;display:inline-flex;gap:6px;align-items:center}
+.lab i{font-style:normal;font-family:'Noto Sans JP',sans-serif;font-weight:500;color:var(--muted)}
+.lab::before{content:"";width:9px;height:9px;background:currentColor}
+.art h1{font:900 clamp(24px,3.4vw,32px)/1.4 'Noto Serif KR',serif;margin:8px 0 6px;letter-spacing:-.01em}
+.meta{font-size:13px;color:var(--muted)}
+.lede{border-left:3px solid var(--line);padding-left:12px;margin:16px 0;color:var(--muted)}
+.buy{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--ind);padding:14px 16px 10px;margin:18px 0}
+.buy h3{font:900 16px/1.4 'Noto Serif KR',serif;color:var(--ind);margin:0 0 6px}
+.row{display:flex;align-items:baseline;gap:8px;font-size:15px;padding:5px 0}
+.row span:first-child{color:var(--muted);white-space:nowrap}
+.row .dots{flex:1;border-bottom:1px dotted #b9ab90;transform:translateY(-4px)}
+.row b{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.yen{font-size:26px;color:var(--ver);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.krw{font-size:14px;color:var(--muted);white-space:nowrap}
+.art h4{font:900 19px/1.45 'Noto Serif KR',serif;color:var(--ind);margin:22px 0 6px}
+.art p{margin:0 0 12px}
+.rank{list-style:none;padding:0;margin:8px 0 0;border-top:1px solid var(--ind)}
+.rank li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rank li>span:first-child{font:900 17px 'Noto Serif KR',serif;color:var(--ind)}
+.rank .p{color:var(--ver-t);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:28px}
+.c{background:var(--card);border:1px solid var(--line);padding:10px 12px;font-size:13px;line-height:1.5}
+.c .chip{height:34px;margin-bottom:8px;border:1px solid rgba(0,0,0,.06)}
+.c strong{display:block;font-size:14px}
+.c code{font:12.5px/1.4 ui-monospace,Menlo,monospace;color:var(--muted)}
+.fix{color:var(--ink);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}
+.scroll{overflow-x:auto}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--ind);font-weight:700;border-bottom:1px solid var(--ind);white-space:nowrap}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.spec{margin-bottom:28px}
+.sample-wm{font:400 22px 'Archivo Black',sans-serif}.sample-se{font:900 20px 'Noto Serif KR',serif}.sample-jp{font:500 14px 'Noto Sans JP',sans-serif}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+</style>
+
+<div class="wrap">
+<header class="mast"><div class="logo">JAPAN<b>-</b>LOG</div><p>색·글꼴 확정안 · 2안 장부 기준 · 최근 업데이트 12.04</p></header>
+
+<div class="grid">
+<article class="art">
+  <span class="lab" style="color:#2f7a52">편의점 <i>コンビニ</i></span>
+  <h1>세븐일레븐 12월 신상 디저트, 한국인이 사기 좋은 5가지</h1>
+  <div class="meta">2026.12.04 · 기준일 12.03</div>
+  <p class="lede">이번 주 세븐일레븐 신상 중 가격 대비 만족도가 높은 디저트 다섯 개를 골랐다.</p>
+  <section class="buy" aria-label="한국인 구매 카드">
+    <h3>한국인 구매 카드</h3>
+    <div class="row" style="align-items:center"><span>가격</span><span class="dots"></span><span><span class="yen">298엔</span> <span class="krw">약 2,780원</span></span></div>
+    <div class="row"><span>판매 기간</span><span class="dots"></span><b>12.03 – 12.23</b></div>
+    <div class="row"><span>판매처</span><span class="dots"></span><b>세븐일레븐 전국</b></div>
+    <div class="row"><span>한국 구매</span><span class="dots"></span><b>불가</b></div>
+  </section>
+  <h4>1. 말차 몽블랑 컵</h4>
+  <p>본문은 16.5px, 줄간격 1.8. 소제목은 명조 900 쪽빛으로 둬서 긴 글에서도 구획이 바로 보이게 했다.</p>
+  <h2 style="margin-top:28px">홈 · 이번 주 살 만한 것 3</h2>
+  <ol class="rank">
+    <li><span>1</span><span>말차 몽블랑 컵</span><span class="p">298엔</span></li>
+    <li><span>2</span><span>로손 바스크 치즈케이크</span><span class="p">1,080엔</span></li>
+    <li><span>3</span><span>패밀리마트 크림빵</span><span class="p">178엔</span></li>
+  </ol>
+  <p class="note">샘플 글입니다. 이 미리보기는 Pretendard 대신 Noto Sans KR로 표시돼요.</p>
+</article>
+
+<div>
+  <h2>색</h2>
+  <div class="sw" id="sw"></div>
+  <h2>글꼴</h2>
+  <div class="spec scroll"><table>
+    <tr><th>쓰는 곳</th><th>글꼴</th><th>크기 (폰 / PC)</th></tr>
+    <tr><td>제호</td><td><span class="sample-wm">JAPAN-LOG</span><br>Archivo Black</td><td class="n">30 / 44</td></tr>
+    <tr><td>글 제목</td><td><span class="sample-se">명조 제목</span><br>Noto Serif KR 900</td><td class="n">24 / 32 · 1.4</td></tr>
+    <tr><td>소제목·카드 제목</td><td>Noto Serif KR 900, 쪽빛</td><td class="n">19 / 21</td></tr>
+    <tr><td>본문</td><td>Pretendard JP 400</td><td class="n">16.5 / 17 · 1.8</td></tr>
+    <tr><td>가격(엔)</td><td>Pretendard 700, 자릿수 맞춤</td><td class="n">26 (목록 15)</td></tr>
+    <tr><td>날짜·라벨·출처</td><td>Pretendard 500</td><td class="n">13 (최소)</td></tr>
+    <tr><td>일본어 라벨</td><td><span class="sample-jp">コンビニ 雑貨 旅 買い方</span><br>Pretendard JP 500</td><td class="n">13</td></tr>
+  </table></div>
+  <p class="note">Noto Serif KR은 가나 글자를 포함하는 것 확인. Pretendard JP는 한글+일본어를 한 글꼴로 덮어서 Pretendard 대신 씁니다.</p>
+</div>
+</div>
+</div>
+
+<script>
+{
+const C=[
+ ['바탕','#f5efe3','','배경'],['카드','#fffaf0','','구매 카드·목록 카드'],['글자','#1c1a17','15.2','본문'],['보조 글자','#5d564b','6.3','날짜·라벨'],['구분선','#d8ccb6','','선 전용'],
+ ['쪽빛','#1f3a68','9.8','선·소제목'],['주홍','#e0482a','3.6','큰 가격(20px↑)·하이픈만'],['주홍 글자용','#b83a1f','5.0','작은 가격 (새로 추가)'],
+ ['편의점','#2f7a52','4.6','그대로'],['과자·간식','#b87400','3.3','네모 전용'],['과자 글자용','#946000','4.7','라벨 글자 (새로 추가)'],
+ ['가챠·캐릭터','#c73b74','4.3','네모 전용'],['가챠 글자용','#b0346b','5.2','라벨 글자 (새로 추가)'],['드럭스토어','#1f6b72','5.4','그대로'],['여행','#6b4aa8','5.8','그대로'],['잡화점','#8a5a3c','5.1','그대로'],['브랜드·콜라보','#66701f','4.7','그대로']];
+document.getElementById('sw').innerHTML=C.map(([n,h,r,u])=>`<div class="c"><div class="chip" style="background:${h}"></div><strong>${n}</strong><code>${h}</code>${r?` · 대비 ${r}`:''}<br><span class="${u.includes('새로')?'fix':''}">${u}</span></div>`).join('');
+}
+</script>
